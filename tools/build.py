@@ -31,9 +31,9 @@ TYPED = [
     "DevOps & Cloud Engineer",
     "I run the cloud behind SDRCloud",
     "I ship backend, frontend and AI",
-    "280+ pull requests merged",
+    "350+ pull requests merged",
 ]
-PRS = "280+ pull requests merged"
+PRS = "350+ pull requests merged"
 
 # (title, light colour, dark colour, light text colour, stack, description, icon path in a 50x50 box)
 DISCIPLINES = [

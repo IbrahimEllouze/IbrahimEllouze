@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Ibrahim Ellouze — DevOps & Cloud Engineer. I run the cloud behind SDRCloud, and I ship backend, frontend and AI. 280+ pull requests merged.">
+  <img src="assets/hero-light.svg" width="100%" alt="Ibrahim Ellouze — DevOps & Cloud Engineer. I run the cloud behind SDRCloud, and I ship backend, frontend and AI. 350+ pull requests merged.">
 </picture>
 
 <picture>
